@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>CrossMath Playable</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <main class="stage" id="stage">
+    <section class="game" aria-label="CrossMath playable demo">
+      <header class="brand">
+        <div class="brand-row">
+          <img class="brand-icon" src="./物料-egil/图片/icon.png" alt="" />
+          <img class="brand-word" src="./物料-egil/图片/CrossMath.png" alt="CrossMath" />
+        </div>
+        <img class="subtitle" src="./物料-egil/图片/Can you solve this level_.png" alt="Can you solve this level?" />
+      </header>
+
+      <section class="board-wrap" aria-label="Puzzle board">
+        <img class="puzzle-bg" src="./物料-egil/图片/底图.png" alt="" />
+        <div class="board" id="board"></div>
+        <div class="fx-layer" id="fxLayer" aria-hidden="true"></div>
+      </section>
+
+      <section class="tokens" id="tokens" aria-label="Number choices"></section>
+
+      <button class="install-button" id="installButton" type="button" aria-label="Install">
+        <img src="./物料-egil/图片/install.png" alt="Install" />
+      </button>
+    </section>
+
+    <div class="guide" id="guide" aria-hidden="true">
+      <img class="guide-hand" src="./物料-egil/图片/手.png" alt="" />
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <section class="modal" id="modal" aria-hidden="true">
+      <div class="modal-backdrop"></div>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <img src="./物料-egil/图片/icon.png" alt="" />
+        <h2 id="modalTitle">Great work!</h2>
+        <p>Keep solving in CrossMath.</p>
+        <button class="modal-install" id="modalInstall" type="button">Install</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="./game.js"></script>
+</body>
+
+</html>
